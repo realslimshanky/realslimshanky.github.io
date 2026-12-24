@@ -6,38 +6,110 @@
   <title>Shashank Kumar — Software Engineer</title>
   <meta name="description" content="Shashank Kumar (realslimshanky) — software engineer in Berlin. I build production systems that turn the messy web into data you can trust, using orchestration, ML and LLMs." />
   <meta name="theme-color" content="#101214" />
+  <link rel="canonical" href="https://shanky.dev/" />
+
+  <meta property="og:type" content="website" />
   <meta property="og:title" content="Shashank Kumar — Software Engineer" />
   <meta property="og:description" content="Software engineer in Berlin. I build production systems that turn the messy web into data you can trust, using orchestration, ML and LLMs." />
   <meta property="og:url" content="https://shanky.dev/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101214'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' dominant-baseline='middle' font-family='ui-monospace,Menlo,monospace' font-weight='700' font-size='38' fill='%23e8a033'%3Es%3C/text%3E%3C/svg%3E" />
+  <meta property="og:image" content="https://shanky.dev/assets/social/card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ingest, transform, serve, without waking anyone at 3am. Shashank Kumar, software engineer in Berlin." />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="alternate" type="application/atom+xml" title="Blog" href="https://shanky.dev/blog/feeds/all.atom.xml" />
+
+  <link rel="preload" href="/assets/fonts/space-mono-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/archivo-400-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shashank Kumar",
+    "alternateName": "realslimshanky",
+    "url": "https://shanky.dev/",
+    "jobTitle": "Software Engineer",
+    "homeLocation": { "@type": "City", "name": "Berlin" },
+    "sameAs": [
+      "https://github.com/realslimshanky",
+      "https://www.linkedin.com/in/shashankkumarkushwaha/"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="frame">
 
     <!-- ───────────── Run header ───────────── -->
     <header class="runbar">
       <span class="who">shashank-kumar</span>
-      <span aria-hidden="true">·</span>
       <span>berlin</span>
-      <span class="pill">PYTHON SINCE 2014</span>
-      <span>@realslimshanky</span>
+      <span class="pill">python since 2014</span>
+      <nav aria-label="Elsewhere">
+        <a href="https://shanky.dev/blog">blog</a>
+        <a href="https://github.com/realslimshanky">github</a>
+        <a href="https://www.linkedin.com/in/shashankkumarkushwaha/">linkedin</a>
+      </nav>
     </header>
+
+    <main id="main">
 
     <!-- ───────────── Hero ───────────── -->
     <section class="hero" aria-label="Introduction">
-      <h1>ingest <span class="arrow" aria-hidden="true">→</span> transform <span class="arrow" aria-hidden="true">→</span> serve<span class="sub">without waking anyone at 3am.</span></h1>
+      <h1>
+        <span class="flow"><span>ingest <i class="arrow" aria-hidden="true">→</i></span> <span>transform <i class="arrow" aria-hidden="true">→</i></span> <span>serve</span></span>
+        <span class="sub">without waking anyone at&nbsp;3am.</span>
+      </h1>
       <p class="hero__lede">
-        Software engineer in Berlin. I build <b>production data systems</b> in Python:
+        I'm Shashank, a software engineer in Berlin. I build <b>production data systems</b> in Python:
         durable Temporal workflows, ML models I train and keep healthy in production,
         and LLM extraction and agents where rules break down. I care about making them
         reliable at scale, and about building the tools that help the people around me
         move faster.
       </p>
+
+      <!-- The headline, drawn. Every bar is placed in minutes after 02:58 on an
+           8-minute axis: --from and --to. Illustrative, not real run data. -->
+      <figure class="night">
+        <div class="night__chart" aria-hidden="true">
+          <div class="night__axis">
+            <span style="--at:0">02:58</span>
+            <span style="--at:2" class="is-3am">03:00</span>
+            <span style="--at:4">03:02</span>
+            <span style="--at:6">03:04</span>
+          </div>
+          <div class="night__names">
+            <span>ingest</span><span>transform</span><span>serve</span><span>on-call</span>
+          </div>
+          <div class="night__plot">
+            <div class="night__sweep">
+              <div class="lane">
+                <span class="bar" style="--from:.2; --to:1.6"><span class="wide">done</span><span class="tight">ok</span></span>
+              </div>
+              <div class="lane">
+                <span class="bar bar--fail" style="--from:1.6; --to:2.4"><span class="wide">failed</span><span class="tight">×</span></span>
+                <span class="wait" style="--from:2.4; --to:3.4">1m</span>
+                <span class="bar bar--fail" style="--from:3.4; --to:4.2"><span class="wide">failed</span><span class="tight">×</span></span>
+                <span class="wait" style="--from:4.2; --to:6.2"><span class="wide">retry in </span>2m</span>
+                <span class="bar" style="--from:6.2; --to:7"><span class="wide">done</span><span class="tight">ok</span></span>
+              </div>
+              <div class="lane">
+                <span class="bar" style="--from:7; --to:7.8"><span class="wide">done</span><span class="tight">ok</span></span>
+              </div>
+              <div class="lane">
+                <span class="bar bar--asleep" style="--from:0; --to:8">asleep</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>The kind of night I build for: a step fails at 3am, backs off, retries and finishes. Nobody gets paged.</figcaption>
+      </figure>
     </section>
 
     <!-- ───────────── Steps ─────────────
@@ -52,40 +124,54 @@
           <span class="label">step 01 · ongoing</span>
         </div>
         <dl class="stack">
-          <dt>orchestration</dt><dd>Temporal, async Python</dd>
-          <dt>data</dt><dd>PostgreSQL, MongoDB, web data at volume</dd>
-          <dt>models</dt><dd>trained, monitored and retrained in production</dd>
-          <dt>llms</dt><dd>extraction and agents where rules break down</dd>
-          <dt>since</dt><dd>2014, shipping in the open</dd>
+          <div><dt>orchestration</dt><dd>Temporal, async Python</dd></div>
+          <div><dt>data</dt><dd>PostgreSQL, MongoDB, web data at volume</dd></div>
+          <div><dt>models</dt><dd>trained, monitored and retrained in production</dd></div>
+          <div><dt>llms</dt><dd>extraction and agents where rules break down</dd></div>
+          <div><dt>since</dt><dd>2014, shipping in the open</dd></div>
         </dl>
       </section>
 
-      <!-- To add a project, copy one <a class="node"> block. Newest first. -->
+      <!-- To add a project, copy one <li class="run">. Newest first. -->
       <section class="step" id="projects">
         <div class="step__head">
-          <h2>things that earned their keep</h2>
+          <h2>things i've built</h2>
           <span class="label">step 02 · shipped</span>
         </div>
-        <div class="nodes">
-          <a class="node" href="https://github.com/realslimshanky/Spider-Sense" target="_blank" rel="noopener">
-            <div class="node__top"><span>2019 — 2025</span><span>extension</span></div>
-            <h3>Spider-Sense</h3>
+        <ol class="runs">
+          <li class="run">
+            <h3><a href="https://github.com/realslimshanky/Pricy">Pricy</a></h3>
+            <p>Predicts the nightly price of a short-term rental from its location, rooms and amenities, served behind an API. ML Zoomcamp capstone.</p>
+            <p class="run__meta">Python · scikit-learn · FastAPI</p>
+          </li>
+          <li class="run">
+            <h3><a href="https://github.com/realslimshanky/Hearty">Hearty</a></h3>
+            <p>Predicts the likelihood of heart disease from health data, from notebook exploration through to a trained model. ML Zoomcamp midterm.</p>
+            <p class="run__meta">Python · scikit-learn · FastAPI</p>
+          </li>
+          <li class="run">
+            <h3><a href="https://github.com/realslimshanky/Spider-Sense">Spider-Sense</a></h3>
             <p>Monitor your spiders deployed on Scrapy Cloud without leaving the browser tab you are already in.</p>
-            <div class="node__tags"><span>JavaScript</span><span>Scrapy Cloud</span><span>16 ★</span></div>
-          </a>
-          <a class="node" href="https://github.com/realslimshanky/Pricy" target="_blank" rel="noopener">
-            <div class="node__top"><span>2026</span><span>ml</span></div>
-            <h3>Pricy</h3>
-            <p>ML Zoomcamp capstone: a price-prediction model trained, packaged and served behind an API.</p>
-            <div class="node__tags"><span>Python</span><span>ML</span><span>API</span></div>
-          </a>
-          <a class="node" href="https://github.com/realslimshanky/Hearty" target="_blank" rel="noopener">
-            <div class="node__top"><span>2025</span><span>ml</span></div>
-            <h3>Hearty</h3>
-            <p>ML Zoomcamp midterm, from notebook exploration through to a trained model.</p>
-            <div class="node__tags"><span>Python</span><span>Jupyter</span></div>
-          </a>
-        </div>
+            <p class="run__meta">JavaScript · get it for
+              <a href="https://addons.mozilla.org/en-US/firefox/addon/spider-sense/">Firefox</a> or
+              <a href="https://chromewebstore.google.com/detail/spider-sense/gdpemckobcbpkgibfiiaeoohjccaebfj">Chrome</a></p>
+          </li>
+          <li class="run">
+            <h3><a href="https://shanky.dev/blog/gsoc-2018-final-report.html">New Contributor Wizard</a></h3>
+            <p>A desktop app that teaches newcomers the tools of open source. Built with Debian for Google Summer of Code.</p>
+            <p class="run__meta">Python · Kivy</p>
+          </li>
+          <li class="run">
+            <h3><a href="https://github.com/realslimshanky/Just-Jobs-Bot">Just Jobs Bot</a></h3>
+            <p>A Telegram bot that takes job openings from employers and posts them to a channel.</p>
+            <p class="run__meta">Python</p>
+          </li>
+          <li class="run">
+            <h3><a href="https://github.com/realslimshanky/PyDelhi-Bot">PyDelhi Bot</a></h3>
+            <p>A Telegram bot for the PyDelhi community, later forked for PyData Delhi and PyLadies Delhi.</p>
+            <p class="run__meta">Python</p>
+          </li>
+        </ol>
       </section>
 
       <section class="step" id="community">
@@ -98,7 +184,6 @@
           swapping half-working demos is still my favourite way to learn something new,
           and the best conversations tend to happen right after the talks end.
         </p>
-        <p class="dim">In Berlin and know a good one? Tell me. And yes, I write code in dark mode.</p>
       </section>
 
       <section class="step out" id="contact">
@@ -106,17 +191,16 @@
           <h2>output</h2>
           <span class="label">step 04 · contact</span>
         </div>
-        <a class="big" href="https://www.linkedin.com/in/shashankkumarkushwaha/" target="_blank" rel="noopener">
-          let's build something good <span class="arrow" aria-hidden="true">→</span>
-        </a>
+        <a class="big" href="https://www.linkedin.com/in/shashankkumarkushwaha/">let's build something good&nbsp;<i class="arrow" aria-hidden="true">→</i></a>
         <ul class="links">
-          <li><a href="https://shanky.dev/blog">blog ↗</a></li>
-          <li><a href="https://github.com/realslimshanky" target="_blank" rel="noopener">github ↗</a></li>
-          <li><a href="https://www.linkedin.com/in/shashankkumarkushwaha/" target="_blank" rel="noopener">linkedin ↗</a></li>
+          <li><a href="https://shanky.dev/blog">blog</a></li>
+          <li><a href="https://github.com/realslimshanky">github</a></li>
+          <li><a href="https://www.linkedin.com/in/shashankkumarkushwaha/">linkedin</a></li>
         </ul>
       </section>
 
     </div>
+    </main>
 
     <footer>
       <span class="label">© 2026 shashank kumar</span>

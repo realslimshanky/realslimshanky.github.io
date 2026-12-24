@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- Source of card.png, the link-preview image. Re-render after changing it (see README). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Social card</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    body { width: 1200px; height: 630px; padding: 72px 80px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    h1 { font: 700 62px/1.15 var(--mono); letter-spacing: -0.045em; margin: 0; white-space: nowrap; }
+    h1 .sub { display: block; color: var(--fg-sub); }
+    .night { margin: 0; }
+    .night__chart { grid-template-columns: 170px 1fr; font-size: 20px; --lane: 50px; }
+    .night__axis { height: 40px; }
+    .bar { padding-left: 7px; }
+    .night__sweep, .night__plot::after { animation: none; }
+    p { font: 400 25px/1 var(--mono); margin: 0; display: flex; justify-content: space-between; }
+    p span { color: var(--fg-sub); }
+  </style>
+</head>
+<body>
+  <h1>ingest <i class="arrow">→</i> transform <i class="arrow">→</i> serve<span class="sub">without waking anyone at 3am.</span></h1>
+  <div class="night"><div class="night__chart">
+    <div class="night__axis"><span style="--at:0">02:58</span><span style="--at:2" class="is-3am">03:00</span><span style="--at:4">03:02</span><span style="--at:6">03:04</span></div>
+    <div class="night__names"><span>ingest</span><span>transform</span><span>serve</span><span>on-call</span></div>
+    <div class="night__plot">
+      <div class="lane"><span class="bar" style="--from:.2; --to:1.6">done</span></div>
+      <div class="lane"><span class="bar bar--fail" style="--from:1.6; --to:2.4">failed</span><span class="wait" style="--from:2.4; --to:3.4">1m</span><span class="bar bar--fail" style="--from:3.4; --to:4.2">failed</span><span class="wait" style="--from:4.2; --to:6.2">retry in 2m</span><span class="bar" style="--from:6.2; --to:7">done</span></div>
+      <div class="lane"><span class="bar" style="--from:7; --to:7.8">done</span></div>
+      <div class="lane"><span class="bar bar--asleep" style="--from:0; --to:8">asleep</span></div>
+    </div>
+  </div></div>
+  <p>Shashank Kumar <span>software engineer, Berlin</span></p>
+</body>
+</html>

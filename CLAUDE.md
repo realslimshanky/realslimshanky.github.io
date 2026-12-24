@@ -15,13 +15,21 @@ showcase of day-job work.
 - One static page: hand-written HTML and CSS, no build step, no framework. GitHub
   Pages serves the files as they are.
 - The page is styled as a workflow run: a header bar, a hero, then numbered steps on a
-  rail (what I do, projects, off the clock, contact). New steps and project cards are
+  rail (what I do, projects, off the clock, contact). New steps and projects are
   added by copying an existing block; comments in the HTML mark where.
+- The hero chart draws the headline: a run that fails at 3am, retries and finishes while
+  on-call sleeps. It is plain HTML positioned by CSS custom properties, and
+  illustrative, not real data.
+- Colour means state: amber is live, teal is done, red is failed. Don't use them as
+  decoration.
+- No JavaScript and no third-party requests: fonts are self-hosted subsets, so visitors'
+  data stays off font CDNs. Motion is CSS only, and everything shows without it.
+- `404.html` shares the stylesheet. GitHub Pages also serves it for broken blog URLs.
 - `assets/github/` holds the profile banner SVGs that the GitHub profile README
   (`realslimshanky` repository) loads from this site. They are generated in that
   repository; keep both copies in sync.
-- `README.md` describes an older version of the site (Three.js hero, a projects JS
-  file) and is out of date.
+- The link-preview image is a screenshot of a small HTML page beside it. Re-render it
+  when the hero changes (command in `README.md`).
 
 ## Run and check
 
