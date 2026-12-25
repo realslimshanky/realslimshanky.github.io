@@ -14,8 +14,8 @@ showcase of day-job work.
 
 - One static page: hand-written HTML and CSS, no build step, no framework. GitHub
   Pages serves the files as they are.
-- The page is styled as a workflow run: a header bar, a hero, then numbered steps on a
-  rail (what I do, projects, off the clock, contact). New steps and projects are
+- The page is styled as a workflow run: a header bar, a hero, then sections on a
+  rail (what I do, projects, off the clock, contact). New sections and projects are
   added by copying an existing block; comments in the HTML mark where.
 - The hero chart draws the headline: a run that fails at 3am, retries and finishes while
   on-call sleeps. It is plain HTML positioned by CSS custom properties, and

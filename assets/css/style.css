@@ -1,6 +1,6 @@
 /* ==========================================================================
    shanky.dev — the page as a workflow run.
-   A rail down the left, a node per step, status labels in the margin.
+   A rail down the left, a node per section.
    No JavaScript, no build step. Dark only, on purpose.
    Colour means state: amber = live, teal = done, red = failed.
    ========================================================================== */
